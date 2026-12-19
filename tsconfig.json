@@ -1,0 +1,120 @@
+{
+  "compilerOptions": {
+    // =====================================================
+    // LANGUAGE AND RUNTIME
+    // =====================================================
+
+    // JavaScript version to compile into.
+    // ES2022 supports modern JavaScript features.
+    "target": "ES2022",
+
+    // Available JavaScript APIs and built-in definitions.
+    "lib": ["ES2022"],
+
+    // Use modern Node.js module resolution.
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+
+    // Load Node.js type definitions.
+    "types": ["node"],
+
+    // =====================================================
+    // PROJECT STRUCTURE
+    // =====================================================
+
+    // Root directory containing your TypeScript source files.
+    // Your project does not require a src/ directory.
+    "rootDir": ".",
+
+    // Directory where compiled JavaScript files are generated.
+    "outDir": "./dist",
+
+    // =====================================================
+    // TYPE SAFETY AND STRICTNESS
+    // =====================================================
+
+    // Enables TypeScript's strict type-checking options.
+    "strict": true,
+
+    // Prevent variables and parameters from implicitly
+    // receiving the 'any' type.
+    "noImplicitAny": true,
+
+    // Require explicit handling of null and undefined.
+    "strictNullChecks": true,
+
+    // Report declared variables that are never used.
+    "noUnusedLocals": true,
+
+    // Report function parameters that are never used.
+    "noUnusedParameters": true,
+
+    // Require functions to return a value on all expected paths.
+    "noImplicitReturns": true,
+
+    // Prevent accidental fallthrough between switch cases.
+    "noFallthroughCasesInSwitch": true,
+
+    // =====================================================
+    // NESTJS DECORATORS
+    // =====================================================
+
+    // Enable experimental TypeScript decorators.
+    // Required for NestJS decorators such as @Module(),
+    // @Controller(), @Injectable(), and @Get().
+    "experimentalDecorators": true,
+
+    // Generate runtime type metadata for decorators.
+    // Used by NestJS dependency injection.
+    "emitDecoratorMetadata": true,
+
+    // =====================================================
+    // MODULE INTEROPERABILITY
+    // =====================================================
+
+    // Enables compatibility with CommonJS modules.
+    "esModuleInterop": true,
+
+    // Allows default imports from modules without
+    // an explicit default export.
+    "allowSyntheticDefaultImports": true,
+
+    // Ensures consistent filename casing across imports.
+    "forceConsistentCasingInFileNames": true,
+
+    // Preserves import/export syntax and requires
+    // explicit type-only imports where appropriate.
+    "verbatimModuleSyntax": false,
+
+    // =====================================================
+    // BUILD AND COMPILER OUTPUT
+    // =====================================================
+
+    // Skip declaration-file checking inside dependencies.
+    "skipLibCheck": true,
+
+    // Generate source maps for debugging compiled JavaScript.
+    "sourceMap": true,
+
+    // Generate .d.ts declaration files.
+    "declaration": true,
+
+    // Generate source maps for declaration files.
+    "declarationMap": true,
+
+    // Remove comments from compiled JavaScript.
+    "removeComments": true,
+
+    // Allow importing JSON files.
+    "resolveJsonModule": true,
+
+    // Prevent emitting output if compilation has errors.
+    "noEmitOnError": true
+  },
+
+  // Include all TypeScript files in your root-level project.
+  "include": ["**/*.ts"],
+
+  // Exclude generated files, dependencies, and test files.
+  "exclude": ["node_modules", "dist", "tests", "**/*.test.ts", "**/*.spec.ts"]
+}

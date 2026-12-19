@@ -1,0 +1,5 @@
+# 1. ESLint and Prettier
+npx lint-staged
+
+# 2. Tests (enable once test setup is ready)
+# npm test
